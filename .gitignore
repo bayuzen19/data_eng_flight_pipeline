@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Airflow runtime
+logs/
+
+# Pipeline output (folders are kept, contents are not)
+data/*/*
+!data/*/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Scratch notebooks
+.ipynb_checkpoints/
+testing.ipynb
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
