@@ -13,7 +13,7 @@ def run_bronze_ingestion(**context):
 
     timestamp = datetime.utcnow().strftime("%Y%m%d%H%M%S")
 
-    path = Path(f"/opt/airflow/data/bronze/fligts_{timestamp}.json")
+    path = Path(f"/opt/airflow/data/bronze/flights_{timestamp}.json")
 
     with open(path, "w") as f:
         json.dump(data,f)

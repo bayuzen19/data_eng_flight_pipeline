@@ -8,7 +8,7 @@ The DAG `flights_ops_medallion_pipeline` runs three tasks in order:
 
 | Task | What it does | Output |
 |---|---|---|
-| `bronze_ingest` | Saves the raw API response | `data/bronze/fligts_<timestamp>.json` |
+| `bronze_ingest` | Saves the raw API response | `data/bronze/flights_<timestamp>.json` |
 | `silver_transform` | Names the 17 OpenSky fields and keeps `icao24`, `origin_country`, `velocity`, `geo_altitude` and `on_ground` | `data/silver/flights_silver_<date>.csv` |
 | `gold_aggregate` | Counts aircraft, averages velocity (m/s) and counts aircraft on the ground, per country | `data/gold/flights_gold_<date>.csv` |
 

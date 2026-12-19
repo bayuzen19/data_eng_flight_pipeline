@@ -15,7 +15,7 @@ def run_gold_aggregate(**context):
             "origin_country"
         ).agg(
             total_flights=("icao24","count"),
-            avg_volicity=("velocity","mean"),
+            avg_velocity=("velocity","mean"),
             on_ground=("on_ground","sum")
         )
         .reset_index()
